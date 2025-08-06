@@ -1,0 +1,9 @@
+server:
+  port: 8082  # Port number for Department service
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/  # URL of the Eureka server
+
+management.tracing.sample-rate: 1.0

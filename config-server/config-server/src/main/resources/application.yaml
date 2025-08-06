@@ -1,0 +1,10 @@
+server:
+  port: 8088  # Port number for Configuration service
+
+spring:
+  application:
+    name: config-server  # Name of the Configuration service
+
+spring.profiles.active: native
+
+
