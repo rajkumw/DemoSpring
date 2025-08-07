@@ -1,0 +1,11 @@
+
+
+spring:
+  application:
+    name: employee-service  # Name of the Department service
+  config:
+    import: optional:configserver:http://localhost:8088  # URL of the Configuration service
+
+
+
+
